@@ -1,0 +1,26 @@
+
+# Web framework & API
+fastapi==0.118.0
+uvicorn==0.37.0
+python-multipart==0.0.20
+
+# Image / PDF processing
+Pillow==11.3.0
+PyMuPDF==1.26.4
+pytesseract==0.3.13
+opencv-python==4.11.0.86
+
+# NLP
+spacy==3.7.4
+transformers==4.57.0
+torch==2.8.0
+
+# Utilities
+numpy>=1.23,<2.3
+requests==2.32.5
+deep-translator==1.10.1
+google-generativeai==0.8.5
+
+# Optional (if you use async typing features)
+typing-extensions==4.15.0
+
